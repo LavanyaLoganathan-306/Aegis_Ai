@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+data/Ai_voice/
+data/human_voice/
+api/temp_audio/
+*.zip
